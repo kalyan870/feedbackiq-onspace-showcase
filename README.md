@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A hosted React web-app showcase created with OnSpace AI.</strong></p>
 
+## Live preview
+
+![Live screenshot of AI-Powered React Web Application](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://react-9bhfes.onspace.build)
+
 ## Demo
 
 The project description lists [the OnSpace demo](https://react-9bhfes.onspace.build). Check hosting availability before a presentation.
