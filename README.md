@@ -1,8 +1,8 @@
-# AI-Powered React Web Application
+# FeedbackIQ — OnSpace Showcase
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ffeedbackiq-onspace-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/feedbackiq-onspace-showcase) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/feedbackiq-onspace-showcase) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build)
 
-<p align="center"><strong>A hosted React web-app showcase created with OnSpace AI.</strong></p>
+<p align="center"><strong>A hosted FeedbackIQ React application showcase created with OnSpace AI. The source code is not included in this repository.</strong></p>
 
 ## Live preview
 
@@ -35,6 +35,6 @@ Add the React source, package manifest, setup/deployment configuration, and scre
 ## Architecture
 
 
-![AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development architecture map](docs/images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.png)
+![feedbackiq-onspace-showcase architecture map](docs/images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.png)
 
 [Architecture notes](docs/architecture.md) · [Editable SVG](docs/images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.svg)
