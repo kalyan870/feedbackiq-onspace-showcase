@@ -1,10 +1,10 @@
-# AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development — architecture and repository status
+# FeedbackIQ — OnSpace Showcase — architecture and repository status
 
-**Repository:** [https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development](https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development)
+**Repository:** [https://github.com/kalyan870/feedbackiq-onspace-showcase](https://github.com/kalyan870/feedbackiq-onspace-showcase)
 
 **Live link:** https://react-9bhfes.onspace.build
 
-![AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development architecture map](images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.png)
+![FeedbackIQ OnSpace showcase concept architecture](images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.png)
 
 [Open the editable SVG](images/ai-powered-react-web-application-built-with-onspace-ai-full-stack-ai-assisted-development-architecture.svg)
 

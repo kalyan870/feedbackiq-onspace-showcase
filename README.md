@@ -1,6 +1,6 @@
 # FeedbackIQ — OnSpace Showcase
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ffeedbackiq-onspace-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/feedbackiq-onspace-showcase) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/feedbackiq-onspace-showcase) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build)
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Ffeedbackiq-onspace-showcase-181717?style=flat-square&logo=github)](https://github.com/kalyan870/feedbackiq-onspace-showcase) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build)
 
 <p align="center"><strong>A hosted FeedbackIQ React application showcase created with OnSpace AI. The source code is not included in this repository.</strong></p>
 
